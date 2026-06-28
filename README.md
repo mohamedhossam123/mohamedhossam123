@@ -1,72 +1,85 @@
-<h1 align="center">Hey, I'm Mohamed Hossam 👋</h1>
+# Hi, I'm Mohamed Hossam 👋
 
-<p align="center">
-  Backend Engineer · CS Student @ Nile University · Building scalable systems
-</p>
+**Software Engineer | Full-Stack Developer | Computer Science Student**
 
-<p align="center">
-  <a href="https://linkedin.com/in/mohamed-hossam-070a1332a">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:mohamedhossam25709@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/mohamedhossam123">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-  </a>
-</p>
+I’m a Computer Science student at Nile University with hands-on experience building scalable, real-time, and high-performance web and mobile applications. I currently work as a **Part-Time Full-Stack Developer at Etqaan**, where I focus on backend performance, load testing, reliability, and shipping production features.
 
----
+## About Me
 
-### About Me
+- 🎓 B.Sc. in Computer Science at **Nile University** — Expected graduation: **October 2028**
+- 💼 Part-Time Full-Stack Developer at **Etqaan**
+- 🧑‍💻 Former Software Engineer Intern at **IECC – NilePreneurs**
+- 🏆 First-place winner at the **GDG NU Full-Stack Competition** with **Memzy**
+- 🎤 Former Head of Software Development at **Microsoft Learn Student Ambassadors – Nile University**
+- ⚡ Interested in scalable systems, backend engineering, real-time applications, distributed systems, and performance optimization
 
-I'm a Computer Science student at **Nile University** (CGPA 3.8/4, graduating 2028) with a strong focus on backend engineering and distributed systems. I enjoy designing performant, reliable systems — from concurrency control and caching strategies to real-time infrastructure and cloud automation.
+## Experience Highlights
 
-Currently interning at **IECC Nile Preneurs**, where I'm building a full-stack reservation system for 5,000+ weekly users. I'm also the **Head of Software Development** at Microsoft Learn Student Ambassadors NU, where I lead workshops on .NET, backend, and frontend development.
+### Etqaan — Part-Time Full-Stack Developer
+**April 2026 – Present**
 
----
+- Identified critical database bottlenecks through **K6 spike testing with 1,000 concurrent users**
+- Resolved Cartesian explosion and N+1 query issues caused by inefficient EF Core queries
+- Fixed thread-pool exhaustion under peak load, improving scalability for thousands of simultaneous exam sessions
+- Built and shipped full-stack product features
+- Added unit, load, and stress testing across major API endpoints
 
-### 🛠 Tech Stack
+### IECC – NilePreneurs — Software Engineer Intern
+**July 2025 – April 2026**
 
-**Languages**
-`Python` `C#` `TypeScript` `JavaScript` `C++` `C`
+- Built a scalable reservation system for the Nile University mobile app using **Django, React Native, PostgreSQL, and GraphQL**
+- Supported more than **5,000 weekly users**
+- Added real-time booking notifications and slot updates using **Django Channels and Redis**
+- Reduced race-condition failures by **82%**
+- Used **Celery and Redis** for reliable background processing
+- Implemented Redis caching with the **Cache-Aside pattern**
+- Redesigned the architecture, reducing infrastructure cost by approximately **56%**
+- Developed unit and end-to-end tests to improve reliability
 
-**Frameworks & Libraries**
-`Django` `.NET Core` `Next.js` `React Native`
+## Featured Projects
 
-**Databases & Messaging**
-`PostgreSQL` `SQL Server` `Redis` `Kafka` `RabbitMQ`
+### [Memzy](https://github.com/mohamedhossam123/Memzy)
 
-**APIs & Protocols**
-`REST` `GraphQL` `WebSockets` `JWT`
+A full-stack social platform built with **Next.js, .NET Core, and SQL Server**.
 
-**Cloud & DevOps**
-`Azure` `Docker` `Microservices` `Celery` `Django Channels`
+- Real-time messaging using WebSockets
+- JWT authentication and RESTful APIs
+- Responsive interface built with Tailwind CSS
+- Reduced average page-load time by **20%**
+- Won **first place** at the GDG NU Full-Stack Competition
 
-**Concepts**
-`DSA` `OOP` `ACID` `CAP Theorem` `Concurrency Control` `Cache-Aside Pattern`
+### [FitLogic](https://github.com/mohamedhossam123/Fitlogic)
 
----
+A fitness application built with **Next.js, .NET Core, and SQL Server**.
 
-### 🚀 Featured Projects
+- Dual recommendation engine for exercise matching and calorie calculation
+- Improved workout-personalization accuracy by **30%**
+- Added smart scheduling to reduce muscle fatigue
+- Added adaptive nutrition guidance and exercise alternatives
+- Increased user retention by **25%**
 
-**[Memzy](https://github.com/mohamedhossam123)** — Social Platform
-> Full-stack social app with real-time messaging (WebSockets), JWT auth, and RESTful APIs. Built with Next.js + .NET Core + SQL Server. **🏆 1st place at GDG NU Fullstack Competition.**
+## Technical Skills
 
-**[FitLogic](https://github.com/mohamedhossam123)** — Fitness App
-> Dual recommendation engine for workout personalization and calorie guidance. Improved retention by 25% and personalization accuracy by 30%. Built with Next.js + .NET Core + SQL Server.
+**Languages**  
+Python, C++, C#, C, JavaScript, TypeScript
 
----
+**Frameworks & Libraries**  
+Next.js, React Native, Django, .NET Core, HTML, CSS, Tailwind CSS
 
-### 📬 Get in Touch
+**Databases & Messaging**  
+SQL Server, PostgreSQL, Redis, Kafka, RabbitMQ
 
-- 📧 mohamedhossam25709@gmail.com
-- 💼 [linkedin.com/in/mohamed-hossam-070a1332a](https://linkedin.com/in/mohamed-hossam-070a1332a)
-- 📱 +20 109 449 1784
+**Cloud & DevOps**  
+Docker, Azure, Microservices, Git
 
----
+**APIs & Protocols**  
+RESTful APIs, GraphQL, WebSockets, JWT, API Keys
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mohamedhossam123&show_icons=true&theme=default&hide_border=true&count_private=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedhossam123&layout=compact&theme=default&hide_border=true" height="150"/>
-</p>
+**Core Concepts**  
+Data Structures & Algorithms, Object-Oriented Programming, Asynchronous Programming, CAP Theorem, ACID Properties, Concurrency Control, Load Testing, Caching
+
+## Connect With Me
+
+- GitHub: [mohamedhossam123](https://github.com/mohamedhossam123)
+- LinkedIn: [Mohamed Hossam](https://www.linkedin.com/in/mohamed-hossam-070a1332a)
+- Email: [mohamedhossam25709@gmail.com](mailto:mohamedhossam25709@gmail.com)
